@@ -34,7 +34,6 @@
   "//": "Hardened eFPGA macro integration",
   "FP_MACRO_HORIZONTAL_HALO": 10,
   "FP_MACRO_VERTICAL_HALO": 10,
-  "RT_MAX_LAYER": "TopMetal1",
   "PDN_MACRO_CONNECTIONS": [
     "eFPGA_top_inst.eFPGA_inst VPWR VGND VPWR VGND"
   ],
@@ -86,7 +85,7 @@
   "RUN_CTS": 1,
 
   "//": "Don't generate power rings",
-  "FP_PDN_MULTILAYER": 0,
+  "FP_PDN_MULTILAYER": 1,
 
   "//": "MAGIC_DEF_LABELS may cause issues with LVS",
   "MAGIC_DEF_LABELS": 0,
