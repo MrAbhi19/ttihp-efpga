@@ -38,7 +38,7 @@
     "eFPGA": {
       "instances": {
         "eFPGA_top_inst.eFPGA_inst": {
-          "location": [20, 20],
+          "location": [350, 60],
           "orientation": "N"
         }
       },
