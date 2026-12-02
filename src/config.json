@@ -34,11 +34,10 @@
   "//": "Hardened eFPGA macro integration",
   "FP_MACRO_HORIZONTAL_HALO": 10,
   "FP_MACRO_VERTICAL_HALO": 10,
-  "SYNTH_KEEP_HIERARCHY_INSTANCES": ["eFPGA_top_inst"],
   "MACROS": {
     "eFPGA": {
       "instances": {
-        "eFPGA_top_inst/eFPGA_inst": {
+        "eFPGA_top_inst.eFPGA_inst": {
           "location": [20, 20],
           "orientation": "N"
         }
