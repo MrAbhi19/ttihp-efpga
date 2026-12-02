@@ -31,6 +31,24 @@
   "//": "https://tinytapeout.com/faq/#how-can-i-map-an-additional-external-clock-to-one-of-the-gpios",
   "CLOCK_PORT": "clk",
 
+  "//": "Hardened eFPGA macro integration",
+  "FP_MACRO_HORIZONTAL_HALO": 10,
+  "FP_MACRO_VERTICAL_HALO": 10,
+  "MACROS": {
+    "eFPGA": {
+      "instances": {
+        "eFPGA_top_inst/eFPGA_inst": {
+          "location": [20, 20],
+          "orientation": "N"
+        }
+      },
+      "gds": ["dir::../macros/eFPGA.gds"],
+      "lef": ["dir::../macros/eFPGA.lef"],
+      "nl": ["dir::../macros/eFPGA.nl.v"],
+      "sdc": ["dir::../macros/eFPGA.sdc"]
+    }
+  },
+
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
