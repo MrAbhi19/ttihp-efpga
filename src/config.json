@@ -37,7 +37,7 @@
   "MACROS": {
     "eFPGA": {
       "instances": {
-        "eFPGA_top_inst/eFPGA_inst": {
+        "eFPGA_inst": {
           "location": [20, 20],
           "orientation": "N"
         }
