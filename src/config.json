@@ -45,7 +45,7 @@
       },
       "gds": ["dir::../macros/eFPGA.gds"],
       "lef": ["dir::../macros/eFPGA.lef"],
-      "nl": ["dir::../macros/eFPGA.vh"]
+      "nl": ["dir::../macros/eFPGA.nl.v"]
     }
   },
 
