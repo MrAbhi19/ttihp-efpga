@@ -34,8 +34,6 @@
   "//": "Hardened eFPGA macro integration",
   "FP_MACRO_HORIZONTAL_HALO": 10,
   "FP_MACRO_VERTICAL_HALO": 10,
-  "PDN_VERTICAL_LAYER": "Metal4",
-  "PDN_HORIZONTAL_LAYER": "TopMetal1",
   "PDN_MACRO_CONNECTIONS": [
     "eFPGA_top_inst.eFPGA_inst VPWR VGND VPWR VGND"
   ],
@@ -55,6 +53,8 @@
 
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
+  "PDN__MULTILAYER": false,
+  "PDN_VERTICAL_LAYER": "Metal4"
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
   "//": "!!! DO NOT CHANGE ANYTHING BELOW THIS POINT !!!",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
