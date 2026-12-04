@@ -37,7 +37,7 @@
   "PDN_VERTICAL_LAYER": "Metal4",
   "PDN_HORIZONTAL_LAYER": "TopMetal1",
   "PDN_MACRO_CONNECTIONS": [
-    "eFPGA_top_inst.eFPGA_inst VPWR VGND VPWR VGND"
+    "eFPGA_top_inst.eFPGA_inst VPWR VGND VDPWR VGND"
   ],
   "MACROS": {
     "eFPGA": {
