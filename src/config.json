@@ -51,8 +51,13 @@
     }
   },
   "RT_MAX_LAYER": "Metal4",
-  "PDN_HORIZONTAL_LAYER": "Metal3",
+  "PDN_MULTILAYER": false,
   "PDN_VERTICAL_LAYER": "Metal4",
+  "pdk::ihp-sg13cmos5l": {
+    "PDN_MULTILAYER": false,
+    "PDN_VERTICAL_LAYER": "Metal4",
+    "RT_MAX_LAYER": "Metal4"
+  },
 
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
