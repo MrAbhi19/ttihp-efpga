@@ -31,7 +31,7 @@
   "//": "https://tinytapeout.com/faq/#how-can-i-map-an-additional-external-clock-to-one-of-the-gpios",
   "CLOCK_PORT": "clk",
 
-  "//": "Hardened eFPGA macro integration (ihp-sg13cmos5l)",
+  "//": "Hardened eFPGA macro integration",
   "FP_MACRO_HORIZONTAL_HALO": 10,
   "FP_MACRO_VERTICAL_HALO": 10,
   "PDN_MACRO_CONNECTIONS": [
@@ -50,12 +50,11 @@
       "nl": ["dir::../macros/eFPGA.nl.v"]
     }
   },
-  "RT_MAX_LAYER": "Metal4",
-  "PDN_HORIZONTAL_LAYER": "Metal3",
-  "PDN_VERTICAL_LAYER": "Metal4",
 
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
+  "PDN_MULTILAYER": false,
+  "PDN_VERTICAL_LAYER": "Metal4",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
   "//": "!!! DO NOT CHANGE ANYTHING BELOW THIS POINT !!!",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
@@ -78,17 +77,17 @@
 
   "GRT_ALLOW_CONGESTION": 1,
 
-  "IO_PIN_H_LENGTH": 2,
-  "IO_PIN_V_LENGTH": 2,
+  "FP_IO_HLENGTH": 2,
+  "FP_IO_VLENGTH": 2,
 
-  "PDN_VPITCH": 50.0,
-  "PDN_VWIDTH": 2.1,
+  "FP_PDN_VPITCH": 50.0,
+  "FP_PDN_VWIDTH": 2.1,
 
   "//": "Clock",
   "RUN_CTS": 1,
 
   "//": "Don't generate power rings",
-  "PDN_MULTILAYER": 0,
+  "FP_PDN_MULTILAYER": 1,
 
   "//": "MAGIC_DEF_LABELS may cause issues with LVS",
   "MAGIC_DEF_LABELS": 0,
