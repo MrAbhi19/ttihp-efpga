@@ -41,7 +41,7 @@
     "eFPGA": {
       "instances": {
         "eFPGA_top_inst.eFPGA_inst": {
-          "location": [350, 60],
+          "location": [171.36, 60],
           "orientation": "N"
         }
       },
@@ -54,8 +54,8 @@
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
   "PDN_MULTILAYER": false,
-  "PDN_HORIZONTAL_LAYER": "Metal3",
   "PDN_VERTICAL_LAYER": "Metal4",
+  "PDN_CFG": "dir::pdn_cfg.tcl",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
   "//": "!!! DO NOT CHANGE ANYTHING BELOW THIS POINT !!!",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
@@ -88,7 +88,7 @@
   "RUN_CTS": 1,
 
   "//": "Don't generate power rings",
-  "FP_PDN_MULTILAYER": 1,
+  "FP_PDN_MULTILAYER": 0,
 
   "//": "MAGIC_DEF_LABELS may cause issues with LVS",
   "MAGIC_DEF_LABELS": 0,
