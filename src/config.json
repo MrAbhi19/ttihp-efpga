@@ -54,8 +54,8 @@
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
   "PDN_MULTILAYER": false,
-  "PDN_HORIZONTAL_LAYER": "Metal3",
   "PDN_VERTICAL_LAYER": "Metal4",
+  "PDN_CFG": "dir::pdn_cfg.tcl",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
   "//": "!!! DO NOT CHANGE ANYTHING BELOW THIS POINT !!!",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
